@@ -5,3 +5,6 @@ Durante as aulas do SENAI, foi desenvolvido semáforos que funcionam apartir do 
 
 ![imagem.wokwi](https://github.com/SenaMoura/Wokwi/blob/main/wokwi.png)
 
+![imagem.wokwis](https://github.com/SenaMoura/Wokwi/blob/main/wokwi.png)
+
+
